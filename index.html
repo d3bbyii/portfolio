@@ -139,6 +139,7 @@ details .prose{margin-top:18px;font-size:15px}
 .proj.three{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media (max-width:1060px){.proj.three{grid-template-columns:1fr}}
 #p-chain{margin-bottom:clamp(8px,1vw,12px)}
+#p-december{grid-column:1/-1}
 .card.wide{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);grid-template-rows:auto 1fr}
 .card.wide .shot img{height:auto;object-fit:contain;border:1.5px solid var(--ink);border-radius:10px;box-shadow:4px 4px 0 var(--sky-2)}
 .card.wide .shot{padding:clamp(12px,2vw,24px);background:#EAF2FA radial-gradient(var(--ink-faint) 1px,transparent 1.3px) 0 0/12px 12px !important}
@@ -417,8 +418,22 @@ footer{text-align:center;font:500 13px/1.6 var(--pixel);color:var(--ink);letter-
 
       <!-- side -->
       <div class="group" id="g-side">
-        <div class="ghead"><h3><span class="zh">自主實作</span><span class="en">Side projects</span></h3><span class="n">× 4</span></div>
+        <div class="ghead"><h3><span class="zh">自主實作</span><span class="en">Side projects</span></h3><span class="n">× 5</span></div>
         <div class="proj">
+          <article class="card wide" id="p-december">
+            <div class="tb"><span class="ctl">— ×</span><span class="ttl">dear-december/</span><span class="dots"><i></i><i></i><i></i></span></div>
+            <div class="shot"><img src="dear-december.webp" alt="Dear December 收禮頁：有 24 扇窗的巴黎公寓插畫與倒數說明" loading="lazy"></div>
+            <div class="cb">
+              <div class="meta"><span class="pill s"><span class="zh">自主實作</span><span class="en">Side project</span></span><span class="pill"><span class="zh">全端・線上倒數日曆</span><span class="en">Full stack · advent calendar</span></span></div>
+              <h3>Dear December <span class="zh">線上聖誕倒數日曆</span><span class="en">· online advent calendar</span></h3>
+              <p class="zh">把想說的話分成 24 天慢慢寄出。送禮的人事先寫好每一天的訊息與連結，可以從 12 月 1 日或之後的任一天開始，一路倒數到平安夜；收到的人打開連結，先看到一顆自訂的雪景球，再走進一棟有 24 扇窗的建築，每天台灣時間 00:00 打開一扇。收禮者不用註冊，送禮者可選擇登入或只靠編輯連結管理。</p>
+              <p class="en">Say what you want to say over 24 days. The sender writes a message and link for each day, starting on December 1 or any later day and counting down to Christmas Eve. The recipient opens the link to a custom snow globe, then a building with 24 windows, one of which unlocks each day at midnight Taiwan time. Recipients need no account; senders can sign in or manage everything through an edit link.</p>
+              <p class="zh">插畫與開窗動畫全用 SVG、Canvas 與原生 JavaScript 完成。後端使用 Supabase，解鎖時間、補寫與定稿規則都寫在 PostgreSQL 函式裡，未解鎖的內容不會傳到瀏覽器；資料表開啟 Row Level Security 且不開放直接讀寫，並加上 Cloudflare Turnstile、每人每日建立上限與 pg_cron 自動刪除。上線後依使用者回報修正錯誤提示，流量統計也在送出前去除網址中的日曆代碼。</p>
+              <p class="en">The illustrations and window animations are built with SVG, Canvas and vanilla JavaScript. Supabase handles the back end: unlock times, backfilling and locking rules live in PostgreSQL functions, so locked content never reaches the browser. Tables use Row Level Security with no direct access, plus Cloudflare Turnstile, per-person daily limits and pg_cron cleanup. After launch I reworked error messages from user reports, and analytics strip calendar IDs from URLs before sending.</p>
+              <div class="chips"><span>HTML · CSS · JS</span><span>SVG · Canvas</span><span>Supabase</span><span>PostgreSQL</span><span>Row Level Security</span><span>Google Identity Services</span><span>Cloudflare Turnstile</span><span>Vercel</span></div>
+              <p class="links"><a href="dear-december.html"><span class="zh">專案介紹</span><span class="en">Project page</span> →</a><a href="https://dear-dec3mber.vercel.app" target="_blank" rel="noopener"><span class="zh">線上試用</span><span class="en">Live demo</span> ↗</a></p>
+            </div>
+          </article>
           <article class="card" id="p-inventory">
             <div class="tb"><span class="ctl">— ×</span><span class="ttl">inventory-dashboard/</span><span class="dots"><i></i><i></i><i></i></span></div>
             <div class="shot"><img src="inventory-dashboard.jpg" alt="庫存補貨決策網頁首頁：下週，這 2,949 種商品該補哪些？" loading="lazy"></div>
