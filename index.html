@@ -326,7 +326,7 @@ footer{text-align:center;font:500 13px/1.6 var(--pixel);color:var(--ink);letter-
 
       <!-- course -->
       <div class="group" id="g-course">
-        <div class="ghead"><h3><span class="zh">課程專案</span><span class="en">Course projects</span></h3><span class="n">× 5</span></div>
+        <div class="ghead"><h3><span class="zh">課程專案</span><span class="en">Course projects</span></h3><span class="n">× 6</span></div>
         <div class="proj">
           <article class="card" id="p-ai">
             <div class="tb"><span class="ctl">— ×</span><span class="ttl">zhuyin-cards/</span><span class="dots"><i></i><i></i><i></i></span></div>
@@ -413,12 +413,26 @@ footer{text-align:center;font:500 13px/1.6 var(--pixel);color:var(--ink);letter-
               <div class="chips"><span><span class="zh">五力分析</span><span class="en">Five Forces</span></span><span>PESTLE</span><span>ESG</span><span><span class="zh">個案研究</span><span class="en">case study</span></span><span><span class="zh">永續轉型</span><span class="en">sustainability transition</span></span></div>
             </div>
           </article>
+          <article class="card" id="p-ibm">
+            <div class="tb"><span class="ctl">— ×</span><span class="ttl">ibm-onboarding-quest/</span><span class="dots"><i></i><i></i><i></i></span></div>
+            <div class="shot"><img src="ibm-onboarding-quest.jpg" alt="IBM 新手村期末簡報封面：把散亂的文件，變成新人可以一關一關破解的 RPG" loading="lazy"></div>
+            <div class="cb">
+              <div class="meta"><span class="pill c"><span class="zh">IBM × NCCU 數位創新沙龍</span><span class="en">IBM × NCCU Digital Innovation Salon</span></span><span class="pill"><span class="zh">小組共同完成</span><span class="en">Team project</span></span></div>
+              <h3><span class="zh">IBM 新手村：把入職文件變成闖關 RPG</span><span class="en">IBM Onboarding Quest</span></h3>
+              <p class="zh">針對 IBM Consulting 的新進顧問：入職資料散在 Excel 清單、連結常常失效，主管也很難追蹤進度；而顧問以工時計費，新人晚一週進專案就是產能損失。我們提出「主管丟資料，新人收到關卡」：主管把訊息、連結與交接文件交給 Quest Agent，自動分類排序成關卡；新人在 3D 辦公室裡一關一關完成，遇到問題由附出處的 AI 助手回答，答不了就轉給真人；HR 只看匿名的卡關統計，找出最需要補強的環節。</p>
+              <p class="en">Built for new consultants at IBM Consulting, whose onboarding materials sit in an Excel list full of dead links that managers rarely track. Since consultants bill by the hour, every week a new hire waits is lost capacity. Our idea: managers drop in materials, new hires receive levels. A Quest Agent sorts messages, links and handover documents into a sequence of levels; new hires work through them in a 3D office, with an AI assistant that cites its sources and hands off to a person when it can't answer; HR sees only anonymous stats on where people get stuck.</p>
+              <p class="zh">期末簡報涵蓋問題定義、與 Excel 清單、Your Learning 課程平台和一般聊天機器人的差異比較、PoC 範圍與限制（Agent 與助手為腳本模擬、尚未串接 LLM），以及三階段導入 Roadmap，並以新人提早進專案的計費人天、導師省下的時數等指標衡量商業價值。</p>
+              <p class="en">The final presentation covers the problem definition, a comparison with the Excel list, the Your Learning course platform and a general chatbot, the PoC's scope and limits (the agent and assistant are scripted, not yet connected to an LLM), a three-phase rollout roadmap, and business-value metrics such as billable days gained when new hires join projects sooner and mentor hours saved.</p>
+              <div class="chips"><span><span class="zh">問題定義</span><span class="en">Problem definition</span></span><span><span class="zh">入職流程</span><span class="en">Onboarding</span></span><span>AI Assistant · RAG</span><span>Gamification</span><span>KPI</span><span>PoC</span></div>
+              <p class="links"><a href="https://frankfangcode.github.io/ibm-onboarding-quest/v2.html#1" target="_blank" rel="noopener"><span class="zh">期末簡報</span><span class="en">Final deck</span> ↗</a></p>
+            </div>
+          </article>
         </div>
       </div>
 
       <!-- side -->
       <div class="group" id="g-side">
-        <div class="ghead"><h3><span class="zh">自主實作</span><span class="en">Side projects</span></h3><span class="n">× 5</span></div>
+        <div class="ghead"><h3><span class="zh">自主實作</span><span class="en">Side projects</span></h3><span class="n">× 6</span></div>
         <div class="proj">
           <article class="card wide" id="p-december">
             <div class="tb"><span class="ctl">— ×</span><span class="ttl">dear-december/</span><span class="dots"><i></i><i></i><i></i></span></div>
@@ -434,6 +448,20 @@ footer{text-align:center;font:500 13px/1.6 var(--pixel);color:var(--ink);letter-
               <p class="en">The illustrations and window animations are built with SVG, Canvas and vanilla JavaScript. Supabase handles the back end: unlock times, backfilling and locking rules live in PostgreSQL functions, so locked content never reaches the browser. Tables use Row Level Security with no direct access, plus Cloudflare Turnstile, per-person daily limits and pg_cron cleanup. After launch I reworked error messages from user reports, and analytics strip calendar IDs from URLs before sending.</p>
               <div class="chips"><span>HTML · CSS · JS</span><span>SVG · Canvas</span><span>Supabase</span><span>PostgreSQL</span><span>Row Level Security</span><span>Google Identity Services</span><span>Cloudflare Turnstile</span><span>Vercel</span></div>
               <p class="links"><a href="dear-december.html"><span class="zh">專案介紹</span><span class="en">Project page</span> →</a><a href="https://dear-dec3mber.vercel.app" target="_blank" rel="noopener"><span class="zh">線上試用</span><span class="en">Live demo</span> ↗</a></p>
+            </div>
+          </article>
+          <article class="card" id="p-koc">
+            <div class="tb"><span class="ctl">— ×</span><span class="ttl">koc-lens/</span><span class="dots"><i></i><i></i><i></i></span></div>
+            <div class="shot"><img src="koc-lens.jpg" alt="KOC Lens 首頁：貼上 KOC 貼文的輸入框與三則範例貼文" loading="lazy"></div>
+            <div class="cb">
+              <div class="meta"><span class="pill s"><span class="zh">自主實作</span><span class="en">Side project</span></span><span class="pill"><span class="zh">LLM・研究雛形</span><span class="en">LLM · research prototype</span></span></div>
+              <h3>KOC Lens <span class="zh">KOC 貼文內容特徵分析器</span><span class="en">· KOC post feature analyzer</span></h3>
+              <p class="zh">貼上一則 KOC 貼文，系統用大型語言模型分析資訊豐富度、描述具體性、第一人稱使用經驗、正反面平衡與商業化語言五項內容特徵，各給 1–5 分和一句理由，並標出判斷所依據的原文句子。這是延伸自 ShareBuy 的研究雛形，用來驗證 LLM 能否從貼文文字辨識出與可信度相關的特徵。</p>
+              <p class="en">Paste a KOC post and a large language model rates five content features (information richness, specificity, first-person experience, pros-and-cons balance and commercial language) from 1 to 5, gives a one-line reason for each, and highlights the sentences in the post it based each judgment on. It is a research prototype that grew out of ShareBuy, testing whether an LLM can pick up credibility-related features from the text of a post.</p>
+              <p class="zh">分析由 Vercel serverless function 呼叫 Gemini，用 responseSchema 強制結構化輸出，API 金鑰只放在伺服器端，並加上 Cloudflare Turnstile。為了防止 LLM 捏造引文，前端會逐字比對每句依據是否真的出現在原文中，找不到就不標色並註明。prompt 保留兩個版本，比較評分標準的寫法如何影響分數分布。</p>
+              <p class="en">A Vercel serverless function calls Gemini with a responseSchema for structured output; the API key stays on the server, behind Cloudflare Turnstile. Because LLMs can invent quotes, the front end checks word for word that every cited sentence really appears in the post, and marks the ones it cannot find. Two prompt versions are kept to compare how the wording of the scoring rubric shifts the scores.</p>
+              <div class="chips"><span>Gemini API</span><span>Prompt Design</span><span>Structured Output</span><span>Vercel Functions</span><span>Cloudflare Turnstile</span><span>JavaScript</span></div>
+              <p class="links"><a href="https://koc-lens.vercel.app" target="_blank" rel="noopener"><span class="zh">線上試用</span><span class="en">Live demo</span> ↗</a></p>
             </div>
           </article>
           <article class="card" id="p-inventory">
@@ -517,7 +545,7 @@ footer{text-align:center;font:500 13px/1.6 var(--pixel);color:var(--ink);letter-
           <p><span class="zh">品牌和顧客的互動越來越多發生在社群上。我想結合文字探勘與顧客資料分析，理解顧客怎麼看待品牌和內容，以及這些看法如何影響消費決策。</span><span class="en">More and more of the interaction between brands and customers happens on social media. I want to combine text mining with customer data analysis to understand how customers see brands and content, and how that shapes what they buy.</span></p>
           <ul class="zh"><li>社群口碑的文字探勘與情緒分析</li><li>顧客分群與顧客價值分析</li><li>行銷活動與合作 KOC 的成效評估</li></ul><ul class="en"><li>Text mining and sentiment analysis of social word-of-mouth</li><li>Customer segmentation and customer value analysis</li><li>Measuring the results of campaigns and KOC partnerships</li></ul>
           <p class="mi"><b><span class="zh">預期影響</span><span class="en">Expected impact</span></b><span class="zh">幫品牌掌握顧客的聲音，調整行銷與顧客經營策略。</span><span class="en">Helping brands hear their customers and adjust marketing and client strategy.</span></p>
-          <p class="rel"><span class="zh">延伸自</span><span class="en">Builds on</span> <a href="#p-sharebuy">ShareBuy</a><a href="#p-groupie">GROUPIE</a></p>
+          <p class="rel"><span class="zh">延伸自</span><span class="en">Builds on</span> <a href="#p-sharebuy">ShareBuy</a><a href="#p-groupie">GROUPIE</a><a href="#p-koc">KOC Lens</a></p>
         </article>
         <article class="fc">
           <span class="k">03 · AI × TRANSFORMATION</span>
@@ -526,7 +554,7 @@ footer{text-align:center;font:500 13px/1.6 var(--pixel);color:var(--ink);letter-
           <p><span class="zh">重點不在 AI 演算法本身，而是企業怎麼把 AI 和資訊系統放進既有流程：從需求訪談、流程梳理，到系統測試與使用者採用。</span><span class="en">The focus is not the AI algorithms themselves but how organizations fit AI and information systems into existing processes, from requirements interviews and process mapping to system testing and user adoption.</span></p>
           <ul class="zh"><li>需求訪談與流程分析</li><li>AI 工具與資訊系統的導入評估</li><li>導入後的使用者採用、SOP 與成效追蹤</li></ul><ul class="en"><li>Requirements interviews and process analysis</li><li>Evaluating AI tools and information systems before adoption</li><li>User adoption, SOPs and results tracking after rollout</li></ul>
           <p class="mi"><b><span class="zh">預期影響</span><span class="en">Expected impact</span></b><span class="zh">幫組織判斷哪些流程適合導入 AI，減少「有系統卻沒人用」的落差。</span><span class="en">Helping organizations judge which processes suit AI, and closing the gap between having a system and people actually using it.</span></p>
-          <p class="rel"><span class="zh">延伸自</span><span class="en">Builds on</span> <a href="#p-ai">字在其樂</a><a href="#p-seat">Let Me See Seat</a></p>
+          <p class="rel"><span class="zh">延伸自</span><span class="en">Builds on</span> <a href="#p-ibm"><span class="zh">IBM 新手村</span><span class="en">IBM Onboarding Quest</span></a><a href="#p-ai">字在其樂</a><a href="#p-seat">Let Me See Seat</a></p>
         </article>
         <article class="fc">
           <span class="k">04 · ESG × INFORMATION SYSTEMS</span>
@@ -665,7 +693,7 @@ function drawPaper(ctx,lang){
   handStar(ctx, TW-M-140, 1700, 120, -Math.PI/2+0.2, j, 'rgba(245,184,207,.95)', false);
   ctx.fillStyle=INK; ctx.textAlign='center'; ctx.font='700 40px '+PIX; ctx.fillText('MIS', TW-M-140, 1712); ctx.textAlign='left';
 
-  ctx.fillStyle=INK; ctx.font='700 36px '+PIX; ctx.fillText(zh?'作品 × 10':'10 projects', M, 1690);
+  ctx.fillStyle=INK; ctx.font='700 36px '+PIX; ctx.fillText(zh?'作品 × 12':'12 projects', M, 1690);
   ctx.fillStyle=SOFT; ctx.font=(zh?'32px '+ROUND:'500 30px '+GLU); ctx.fillText(zh?'往下捲動打開資料夾 ✦':'scroll down to open the folders ✦', M, 1745);
 }
 function makeTex(){

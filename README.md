@@ -25,7 +25,9 @@
 | GROUPIE | 課程專案・資料庫管理 | 依專長與角色偏好推薦組員的分組媒合平台 |
 | ChainPortfolio | 課程專案・資訊創新 | 把學習經歷變成可驗證 Badge NFT 的鏈上能力護照 |
 | 永續轉型策略分析 | 課程專案・ESG 永續投資與綠色金融創新 | 以儒鴻與 Patagonia 為個案的企業永續轉型分析 |
+| IBM 新手村 | 課程專案・IBM × NCCU 數位創新沙龍 | 把 IBM 顧問的入職文件變成闖關 RPG 的提案與 PoC，小組共同完成（[簡報](https://frankfangcode.github.io/ibm-onboarding-quest/v2.html#1)） |
 | 庫存補貨決策 | 個人專案 | 用 ABC／XYZ 分類、需求預測與庫存模擬決定該補哪些商品（[網站](https://inventory-dashboard-six-sandy.vercel.app)） |
+| KOC Lens | 個人專案 | 用 LLM 分析 KOC 貼文五項內容特徵，並逐字比對引用的原文依據（[Demo](https://koc-lens.vercel.app)） |
 | Dear December | 個人專案 | 分 24 天寄出訊息的線上聖誕倒數日曆，截至 12/8 已有 2,352 位建立者、瀏覽次數逾 3.8 萬次（[Demo](https://dear-dec3mber.vercel.app)） |
 | Let Me See Seat | 個人專案 | 主辦方畫座位圖、參加者排隊選位的線上劃位系統（[Demo](https://let-me-see-seat.vercel.app)） |
 | Pomodoro Farm | 個人專案 | 以電腦視覺判斷專注狀態的番茄鐘（[Demo](https://pomodoro-farm.vercel.app)） |
